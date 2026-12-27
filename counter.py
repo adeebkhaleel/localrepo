@@ -1,0 +1,1 @@
+print("new repository for learning git")
